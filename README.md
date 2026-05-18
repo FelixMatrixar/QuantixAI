@@ -1,4 +1,4 @@
-# Qtix AI
+# Quantix AI
 
 > **Steel takeoffs in two minutes.**
 > Drop a structural drawing. Every member measured, labelled, and exported to a clean Bill of Materials — no pixel-guessing, no manual tallying.
@@ -7,7 +7,7 @@
 
 ## What it does
 
-Qtix AI is an agentic AI system for structural steel quantity takeoffs. You upload a vector PDF drawing, describe what you want annotated, and an AI agent autonomously:
+Quantix AI is an agentic AI system for structural steel quantity takeoffs. You upload a vector PDF drawing, describe what you want annotated, and an AI agent autonomously:
 
 1. Reads vector geometry and text directly from the PDF
 2. Snaps to structural member lines
@@ -124,8 +124,8 @@ The agent runs a **ReAct loop** — Reasoning + Acting — calling tools iterati
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/your-org/qtix-ai.git
-cd qtix-ai
+git clone https://github.com/FelixMatrixar/QuantixAI.git
+cd QuantixAI
 pnpm install
 ```
 
@@ -210,11 +210,11 @@ These are enforced server-side. Adjust in `apps/api/src/chat/chat.controller.ts`
 
 ## Deployment
 
-The production setup runs frontend on [qtix.online](https://qtix.online) (Nginx static) and the API + Python services on a VPS behind Nginx + Let's Encrypt.
+The production setup runs frontend on [Quantix.online](https://Quantix.online) (Nginx static) and the API + Python services on a VPS behind Nginx + Let's Encrypt.
 
 ```
-qtix.online      →  Nginx → /opt/fe/apps/web/dist/   (static)
-api.qtix.online  →  Nginx → localhost:3000            (NestJS)
+Quantix.online      →  Nginx → /opt/fe/apps/web/dist/   (static)
+api.Quantix.online  →  Nginx → localhost:3000            (NestJS)
                          ↓
                   localhost:8001/8002/8003             (Python)
 ```
