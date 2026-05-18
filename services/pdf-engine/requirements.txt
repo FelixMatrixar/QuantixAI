@@ -1,0 +1,19 @@
+# Core server
+fastapi
+uvicorn[standard]
+pydantic
+
+# PDF processing
+pymupdf
+
+# Raster pipeline (annotate_raster_page)
+numpy
+opencv-python-headless
+scikit-image
+paddlepaddle==2.6.2
+paddleocr==2.8.1
+
+# Testing
+pytest
+httpx
+pytest-asyncio

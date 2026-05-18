@@ -1,0 +1,58 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Conversation {
+  id             String       @id @default(cuid())
+  userId         String?
+  title          String?
+  pdfPath        String?
+  workingPdfPath String?
+  filename       String?
+  pdfType        String       @default("vector")
+  deletedAt      DateTime?
+  createdAt      DateTime     @default(now())
+  updatedAt      DateTime     @updatedAt
+  messages       Message[]
+  llmCallLogs    LlmCallLog[]
+
+  @@index([userId])
+}
+
+model Message {
+  id             String       @id @default(cuid())
+  conversationId String
+  role           MessageRole
+  content        String
+  toolCalls      Json?
+  drawingBbox    Json?
+  llmTier        String?
+  createdAt      DateTime     @default(now())
+  conversation   Conversation @relation(fields: [conversationId], references: [id], onDelete: Cascade)
+
+  @@index([conversationId])
+}
+
+enum MessageRole {
+  USER
+  ASSISTANT
+}
+
+model LlmCallLog {
+  id             String        @id @default(cuid())
+  conversationId String?
+  conversation   Conversation? @relation(fields: [conversationId], references: [id], onDelete: SetNull)
+  tier           String        @default("openrouter")
+  model          String
+  success        Boolean
+  errorCode      String?
+  durationMs     Int
+  createdAt      DateTime      @default(now())
+
+  @@index([conversationId])
+}

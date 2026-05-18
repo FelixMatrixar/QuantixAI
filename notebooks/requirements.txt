@@ -1,0 +1,9 @@
+jupyter
+notebook
+ipykernel
+requests
+python-dotenv
+pandas
+openpyxl
+pymupdf
+Pillow

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <!-- background -->
+  <rect width="1200" height="630" fill="#131316"/>
+  <!-- left orange bar -->
+  <rect width="6" height="630" fill="#FF5A1F"/>
+  <!-- bottom orange bar -->
+  <rect y="620" width="1200" height="10" fill="#FF5A1F" opacity="0.4"/>
+
+  <!-- Q mark badge -->
+  <rect x="80" y="195" width="160" height="160" rx="24" fill="#1c1c20"/>
+  <rect x="80" y="195" width="160" height="160" rx="24" fill="none" stroke="#FF5A1F" stroke-width="2" opacity="0.4"/>
+  <text x="160" y="310" font-family="system-ui, -apple-system, sans-serif" font-size="110" font-weight="800" fill="#FF5A1F" text-anchor="middle">Q</text>
+
+  <!-- Qtix AI wordmark -->
+  <text x="280" y="295" font-family="system-ui, -apple-system, sans-serif" font-size="88" font-weight="700" fill="#f0f0f2" letter-spacing="-2">Qtix AI</text>
+
+  <!-- tagline -->
+  <text x="280" y="360" font-family="system-ui, -apple-system, sans-serif" font-size="34" fill="#7a7a8c" letter-spacing="0">Steel takeoffs in two minutes</text>
+
+  <!-- divider -->
+  <rect x="80" y="415" width="1040" height="1" fill="#2e2e35"/>
+
+  <!-- feature chips -->
+  <text x="80" y="470" font-family="system-ui, -apple-system, sans-serif" font-size="24" fill="#FF5A1F">✓</text>
+  <text x="110" y="470" font-family="system-ui, -apple-system, sans-serif" font-size="24" fill="#7a7a8c">Vector PDF — 0.001m precision</text>
+
+  <text x="430" y="470" font-family="system-ui, -apple-system, sans-serif" font-size="24" fill="#FF5A1F">✓</text>
+  <text x="460" y="470" font-family="system-ui, -apple-system, sans-serif" font-size="24" fill="#7a7a8c">Auto BOM export</text>
+
+  <text x="730" y="470" font-family="system-ui, -apple-system, sans-serif" font-size="24" fill="#FF5A1F">✓</text>
+  <text x="760" y="470" font-family="system-ui, -apple-system, sans-serif" font-size="24" fill="#7a7a8c">50+ members in ~2 min</text>
+
+  <!-- url -->
+  <text x="1120" y="596" font-family="system-ui, -apple-system, sans-serif" font-size="22" fill="#4a4a5a" text-anchor="end">qtix.online</text>
+</svg>
